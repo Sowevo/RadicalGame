@@ -1,0 +1,51 @@
+{
+    "name" : "偏旁挑战",
+    "appid" : "__UNI__E7DD11F",
+    "description" : "偏旁挑战",
+    "vueVersion" : "3",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "h5" : {
+        "title" : "Radical Game"
+    },
+    "app-plus" : {
+        "distribute" : {
+            "ios" : {
+                "dSYMs" : false
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "static/appicon/icons/72x72.png",
+                    "xhdpi" : "static/appicon/icons/96x96.png",
+                    "xxhdpi" : "static/appicon/icons/144x144.png",
+                    "xxxhdpi" : "static/appicon/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "static/appicon/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "static/appicon/icons/76x76.png",
+                        "app@2x" : "static/appicon/icons/152x152.png",
+                        "notification" : "static/appicon/icons/20x20.png",
+                        "notification@2x" : "static/appicon/icons/40x40.png",
+                        "proapp@2x" : "static/appicon/icons/167x167.png",
+                        "settings" : "static/appicon/icons/29x29.png",
+                        "settings@2x" : "static/appicon/icons/58x58.png",
+                        "spotlight" : "static/appicon/icons/40x40.png",
+                        "spotlight@2x" : "static/appicon/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "static/appicon/icons/120x120.png",
+                        "app@3x" : "static/appicon/icons/180x180.png",
+                        "notification@2x" : "static/appicon/icons/40x40.png",
+                        "notification@3x" : "static/appicon/icons/60x60.png",
+                        "settings@2x" : "static/appicon/icons/58x58.png",
+                        "settings@3x" : "static/appicon/icons/87x87.png",
+                        "spotlight@2x" : "static/appicon/icons/80x80.png",
+                        "spotlight@3x" : "static/appicon/icons/120x120.png"
+                    }
+                }
+            }
+        }
+    }
+}

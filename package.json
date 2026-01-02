@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "cnchar": "^3.2.6",
+    "cnchar-radical": "^3.2.6"
+  }
+}
